@@ -1,0 +1,16 @@
+name: MyApp
+options:
+  bundleIdPrefix: com.l7b7
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MyApp:
+    type: application
+    platform: iOS
+    sources:
+      - App
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.l7b7.myapp
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
